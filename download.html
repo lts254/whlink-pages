@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>W-H互传 · 电脑端下载</title>
+<style>
+  :root{--ink:#12161d;--sub:#5a6476;--line:#e9eef6;--brand:#5b5bd6;--brand2:#7c6ff0}
+  *{box-sizing:border-box}
+  body{margin:0;background:#f7f9fd;color:var(--ink);
+    font:15px/1.75 -apple-system,"HarmonyOS Sans SC","PingFang SC","Microsoft YaHei",sans-serif}
+  .wrap{max-width:760px;margin:0 auto;padding:48px 20px 64px}
+  .hero{text-align:center;margin-bottom:32px}
+  .logo{width:88px;height:88px;border-radius:22px;margin:0 auto 18px;
+    background:linear-gradient(135deg,#ffffff 0%,#eef0ff 100%);
+    box-shadow:0 10px 30px rgba(91,91,214,.18);display:flex;align-items:center;justify-content:center;
+    font-size:30px;font-weight:700;color:var(--brand)}
+  h1{font-size:26px;margin:0 0 8px;letter-spacing:.5px}
+  .tag{color:var(--sub);font-size:14px;margin:0}
+  .card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;margin-bottom:20px;
+    box-shadow:0 8px 24px rgba(18,22,29,.04)}
+  .card h2{font-size:16px;margin:0 0 14px}
+  .dl{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+  .btn{display:inline-block;background:linear-gradient(135deg,var(--brand2),var(--brand));
+    color:#fff;text-decoration:none;padding:14px 28px;border-radius:30px;font-weight:600;font-size:15px;
+    box-shadow:0 8px 20px rgba(91,91,214,.28)}
+  .btn:hover{filter:brightness(1.05)}
+  .meta{color:var(--sub);font-size:13px}
+  ol{margin:0;padding-left:20px}
+  ol li{margin:8px 0}
+  .note{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-size:13px;color:var(--sub)}
+  code{background:#eef2f9;padding:1px 6px;border-radius:6px;font-size:13px}
+  a.link{color:var(--brand);text-decoration:none}
+  footer{text-align:center;color:var(--sub);font-size:12px;margin-top:28px}
+  .badge{display:inline-block;background:#eef0ff;color:var(--brand);border-radius:8px;
+    padding:2px 8px;font-size:12px;margin-left:6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="hero">
+    <div class="logo">⇄</div>
+    <h1>W-H互传 · 电脑端</h1>
+    <p class="tag">手机 / 平板 ↔ 电脑，同一 Wi-Fi 直接互传，不用数据线、不上传云端</p>
+  </div>
+
+  <div class="card">
+    <h2>下载 Windows 电脑端</h2>
+    <div class="dl">
+      <a class="btn" href="https://github.com/lts254/whlink-pages/releases/latest/download/WHLink-Setup.exe">下载 Windows 版</a>
+      <span class="meta">Windows 10 / 11 · 64 位 · 约 66 MB · 免费</span>
+    </div>
+    <p class="note" style="margin-top:16px">
+      首次运行时 Windows 可能提示“已保护你的电脑”（程序未做数字签名）。点
+      <b>更多信息 → 仍要运行</b> 即可，不影响使用。
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>三步开始互传</h2>
+    <ol>
+      <li>在电脑上运行 <code>W-H互传</code>，窗口里会显示配对二维码；</li>
+      <li>手机和电脑连到<b>同一个 Wi-Fi</b>；</li>
+      <li>手机打开应用，会自动发现这台电脑，点「连接」或扫电脑上的二维码即可。</li>
+    </ol>
+    <p class="note" style="margin-top:14px">
+      配对一次后会记住，下次打开自动连接。手机上可在「使用帮助」查看图文说明；
+      没有电脑时，应用内提供<b>演示模式</b>，可先体验完整流程。
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>手机端</h2>
+    <p style="margin:0">在华为应用市场搜索 <b>W-H互传</b> 安装（HarmonyOS 6.0 及以上，支持手机与平板）。
+      <span class="badge">鸿蒙端</span></p>
+  </div>
+
+  <div class="card">
+    <h2>常见问题</h2>
+    <ol>
+      <li>连不上？确认手机和电脑在同一 Wi-Fi，电脑端窗口处于打开状态；部分公共 Wi-Fi 会隔离设备。</li>
+      <li>电脑防火墙拦截？首次运行允许「W-H互传」访问专用网络即可。</li>
+      <li>数据会被上传吗？不会。文件只在你自己的手机与电脑之间经局域网传输，不经过任何服务器。</li>
+    </ol>
+  </div>
+
+  <p style="text-align:center;margin:22px 0">
+    <a class="link" href="privacy.html">隐私政策</a>
+  </p>
+
+  <footer>
+    开发者：张嘉泽 · 联系邮箱 3184296548@qq.com<br>
+    W-H互传 · 局域网文件互传工具
+  </footer>
+
+</div>
+</body>
+</html>
